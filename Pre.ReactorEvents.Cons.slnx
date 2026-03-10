@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Pre.ReactorEvents.Cons/Pre.ReactorEvents.Cons.csproj" />
+  <Project Path="Pre.ReactorEvents.Core/Pre.ReactorEvents.Core.csproj" />
+</Solution>
